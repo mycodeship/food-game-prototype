@@ -59,7 +59,7 @@ const FOODS = {
     "カップラーメン": {
         hp: 5,
         fullness: 15,
-        comment: "とりあえず満たされた"
+        comment: "ありがたい…"
     },
 
     // BAD
@@ -111,16 +111,16 @@ const FOODS = {
         comment: "強烈な臭い…"
     },
 
-    "古すぎる牛乳": {
+    "腐った牛乳": {
         hp: -35,
         fullness: 5,
-        comment: "完全にアウト…"
+        comment: "うげ…"
     },
 
     "虫の盛り合わせ": {
         hp: -70,
         fullness: 5,
-        comment: "精神ダメージが大きい…"
+        comment: "うぅ…"
     }
 };
 
@@ -136,7 +136,7 @@ const BAD_FOODS = [
     "ミミズ",
     "石",
     "腐った魚",
-    "古すぎる牛乳",
+    "腐った牛乳",
     "虫の盛り合わせ"
 ];
 
